@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "Si usás este software o sus resultados, citá el trabajo original."
+title: "curie-patagonia: estimación de la Profundidad del Punto de Curie en Patagonia y la plataforma continental atlántica"
+abstract: >-
+  Código para la estimación de la Profundidad del Punto de Curie (PPC) al sur de
+  los 38°S, sobre Patagonia continental y la plataforma continental atlántica
+  adyacente, a partir del análisis espectral de anomalías magnéticas de la base
+  global WDMAM. Implementa de manera complementaria el método del centroide
+  (Tanaka et al., 1999) y el método fractal (Bouligand et al., 2009), con un
+  enfoque multiventana orientado a evaluar la estabilidad de las estimaciones y
+  su dependencia con la escala de análisis.
+type: software
+authors:
+  - family-names: Pennacchio
+    given-names: Gastón
+    orcid: "https://orcid.org/0009-0007-0315-3538"
+    affiliation: "Universidad Nacional de Córdoba, Facultad de Ciencias Exactas, Físicas y Naturales, Escuela de Geología"
+repository-code: "https://github.com/GastonPennacchio/curie-patagonia"
+license: MIT
+version: "1.0.0"
+date-released: "2026-08-07"
+keywords:
+  - Curie point depth
+  - magnetic anomalies
+  - spectral analysis
+  - Patagonia
+  - lithospheric thermal structure
+  - WDMAM
+references:
+  - type: thesis
+    title: "Determinación de la profundidad de Curie mediante el uso de anomalías magnéticas en la Patagonia y la plataforma continental atlántica"
+    authors:
+      - family-names: Pennacchio
+        given-names: Gastón
+        orcid: "https://orcid.org/0009-0007-0315-3538"
+    year: 2026
+    institution:
+      name: "Universidad Nacional de Córdoba, Facultad de Ciencias Exactas, Físicas y Naturales"
+    thesis-type: "Trabajo Final de Geología"
+    doi: "10.5281/zenodo.21843253"
+  - type: article
+    title: "PyCurious: A Python module for computing the Curie depth from the magnetic anomaly"
+    authors:
+      - family-names: Mather
+        given-names: Ben
+      - family-names: Delhaye
+        given-names: Robert
+      - family-names: Müller
+        given-names: Dietmar
+    journal: "Journal of Open Source Software"
+    volume: 4
+    issue: 39
+    start: 1544
+    year: 2019

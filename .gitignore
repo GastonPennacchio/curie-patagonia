@@ -1,0 +1,25 @@
+# Credenciales - NUNCA subir
+.env
+*token*.txt
+*token*.json
+*.key
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Datos pesados (documentar el origen en data/README.md)
+*.nc
+*.grd
+*.tif
+*.sgy
+data/raw/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
